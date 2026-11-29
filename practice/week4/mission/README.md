@@ -1,5 +1,7 @@
 # 넥플릭스 4주차 사전 과제
 
+발표·실습 페이지: https://nexflix-data-fetching-lab.vercel.app (과제 해설은 [/mission](https://nexflix-data-fetching-lab.vercel.app/mission))
+
 저장소를 클론하고 발표 브랜치로 이동합니다.
 
 ```sh

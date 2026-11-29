@@ -34,10 +34,10 @@ export const movie = {
 };
 
 export const reviews = [
-  { author: '이채원', text: 'await 하나 지웠을 뿐인데 2초가 빨라졌어요.' },
-  { author: '강효정', text: '워터폴이 이렇게 무서운 거였다니..' },
-  { author: '심민식', text: '다음 편 Data Mutations도 기대됩니다.' },
-  { author: '조예슬', text: 'Promise.all, 이제 안 까먹을 듯' },
+  { author: '이채원', text: '계단 장면 이후로 집이 다르게 보여요.' },
+  { author: '강효정', text: '짜파구리 먹고 싶어졌는데 끝나고 나니 마음이 복잡..' },
+  { author: '심민식', text: '냄새 얘기가 나올 때마다 괜히 찔렸어요.' },
+  { author: '조예슬', text: '두 번째 볼 때 복선이 다 보여서 소름' },
 ];
 
 export const similarMovies = ['올드보이', '버닝', '헤어질 결심'];

@@ -421,9 +421,24 @@ export const slides: Slide[] = [
     title: "서버 컴포넌트에서는 Route Handler를 부르지 않는다",
     topic: "Client Fetching",
     source: sources.bff,
-    paragraphs: [
-      "Route Handler는 브라우저를 위한 주소입니다. 서버 컴포넌트는 이미 서버에 있으니 readReviews() 같은 데이터 함수를 직접 부르면 됩니다.",
-      "서버 컴포넌트에서 자기 앱의 /api 주소를 fetch 하면 렌더링 과정과 핸들러 사이에 HTTP 왕복이 한 번 더 생겨 느려집니다. 빌드 때 미리 렌더링하는 페이지라면 요청을 받을 서버가 떠 있지 않아 빌드가 실패합니다.",
+    body: "Route Handler는 브라우저를 위한 주소입니다. 서버 컴포넌트는 이미 서버에 있으니 데이터 함수를 직접 부르면 됩니다.",
+    code: "// ❌ 서버 컴포넌트에서 자기 API를 fetch\nconst res = await fetch('http://localhost:3000/api/reviews');\nconst reviews = await res.json();\n\n// ✅ 데이터 함수를 바로 호출\nconst reviews = await readReviews();",
+    codeNotes: [
+      {
+        code: "fetch('…/api/reviews')",
+        detail:
+          "같은 서버 안에서 자기한테 HTTP 요청을 한 번 더 보내는 셈입니다. 요청을 만들고, 받고, JSON으로 바꿨다가 다시 푸는 비용만 늘어납니다.",
+      },
+      {
+        code: "pnpm build",
+        detail:
+          "빌드할 때도 미리 렌더링하는 페이지의 서버 컴포넌트는 실행됩니다. 그런데 서버는 빌드가 끝나고 pnpm start를 해야 뜨기 때문에, 요청을 받을 곳이 없어 빌드가 실패합니다.",
+      },
+      {
+        code: "readReviews()",
+        detail:
+          "Route Handler도 결국 안에서 이 함수를 부릅니다. 서버 컴포넌트는 중간 단계 없이 바로 부르면 됩니다.",
+      },
     ],
   },
   {

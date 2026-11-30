@@ -1,0 +1,37 @@
+{
+  "name": "sample",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+<<<<<<< HEAD
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+=======
+    "next": "16.4.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "typescript": "^5"
+>>>>>>> 5b4d0fa646a033191ea6eeb23a495ae5fc3c83ff
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+<<<<<<< HEAD
+    "eslint-config-next": "16.4.6",
+    "typescript": "^5"
+  },
+  "packageManager": "pnpm@12.18.0"
+=======
+    "eslint-config-next": "16.4.5"
+  }
+>>>>>>> 5b4d0fa646a033191ea6eeb23a495ae5fc3c83ff
+}
